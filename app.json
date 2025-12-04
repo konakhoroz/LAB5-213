@@ -1,4 +1,9 @@
 {
   "name": "PlatformSettingsApp",
-  "displayName": "PlatformSettingsApp"
+  "displayName": "PlatformSettingsApp",
+  "extra": {
+    "eas": {
+      "projectId": "fc10e00d-0579-4c75-891b-77de9be8fade"
+    }
+  }
 }
